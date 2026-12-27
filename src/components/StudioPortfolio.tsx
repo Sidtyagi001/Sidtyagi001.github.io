@@ -480,24 +480,55 @@ export function StudioPortfolio() {
                 </span>
                 <span className="text-[#00e5ff]">{PROFILE.highlight.tag}</span>
               </div>
-              <div className="mt-2.5 flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
+              <div className="mt-2.5 flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
                 <div className="max-w-2xl">
                   <h3 className="text-xl font-bold text-[#e6f2f0]">
-                    {PROFILE.highlight.title}
+                    <a
+                      href={PROFILE.highlight.repoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="transition-colors hover:text-[#39ff14]"
+                    >
+                      {PROFILE.highlight.title}
+                    </a>
                   </h3>
                   <p className="mt-1 text-sm leading-relaxed text-[#cfe7e4]">
                     {PROFILE.highlight.description}
                   </p>
+                  <div className="mt-3 flex flex-wrap gap-1.5">
+                    {PROFILE.highlight.tags.map((tech) => (
+                      <span
+                        key={tech}
+                        className="border border-[#00e5ff]/35 bg-[#05070a] px-2.5 py-1 font-mono text-[11px] text-[#00e5ff]"
+                      >
+                        {tech}
+                      </span>
+                    ))}
+                  </div>
                 </div>
-                <div className="flex flex-wrap gap-1.5">
-                  {PROFILE.highlight.tags.map((tech) => (
-                    <span
-                      key={tech}
-                      className="border border-[#00e5ff]/35 bg-[#05070a] px-2.5 py-1 font-mono text-[11px] text-[#00e5ff]"
+                <div className="flex flex-wrap items-center gap-2.5 md:shrink-0">
+                  <a
+                    href={PROFILE.highlight.repoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 border border-[#39ff14] bg-[#39ff14] px-4 py-2 font-mono text-xs font-bold uppercase tracking-wider text-[#05070a] transition-colors hover:bg-[#52ff30]"
+                  >
+                    <GitHubIcon className="h-3.5 w-3.5" />
+                    View Repo
+                    <ExternalLink className="h-3 w-3" />
+                  </a>
+                  {PROFILE.highlight.demoUrl && (
+                    <a
+                      href={PROFILE.highlight.demoUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 border border-[#00e5ff] bg-[#00e5ff]/10 px-4 py-2 font-mono text-xs font-bold uppercase tracking-wider text-[#00e5ff] transition-colors hover:bg-[#00e5ff] hover:text-[#05070a]"
                     >
-                      {tech}
-                    </span>
-                  ))}
+                      <Globe className="h-3.5 w-3.5" />
+                      Open Colab
+                      <ExternalLink className="h-3 w-3" />
+                    </a>
+                  )}
                 </div>
               </div>
             </div>

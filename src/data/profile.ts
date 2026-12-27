@@ -80,8 +80,10 @@ export const PROFILE = {
     tag: "FEATURED_TOOL",
     title: "YOLO Auto-Annotation Tool",
     description:
-      "An automated labeling utility built in Python and Google Colab that runs YOLO inference to generate pre-annotations exported in LabelMe JSON format.",
-    tags: ["Python", "Google Colab", "YOLO", "LabelMe JSON"],
+      "YOLO + Segment Anything (SAM) auto-annotation → LabelMe JSON polygons, human review queue, and precision / recall / mask IoU evaluation. CLI + Python API + Google Colab notebook.",
+    tags: ["Python", "Google Colab", "YOLO", "SAM", "LabelMe JSON"],
     repoUrl: "https://github.com/Sidtyagi001/yolo-auto-annotate",
+    demoUrl:
+      "https://colab.research.google.com/github/Sidtyagi001/yolo-auto-annotate/blob/main/notebooks/auto_annotate.ipynb",
   },
 } as const;
