@@ -27,6 +27,7 @@ jobs:
       - name: Build static export for GitHub Pages
         env:
           NEXT_STATIC_EXPORT: "1"
+          NEXT_PUBLIC_STATIC_EXPORT: "1"
           NEXT_PUBLIC_REPOS_API_URL: ${{ vars.NEXT_PUBLIC_REPOS_API_URL }}
         run: |
           mv src/app/api /tmp/next_api_backup

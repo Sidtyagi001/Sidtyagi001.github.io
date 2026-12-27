@@ -166,6 +166,29 @@ export function useRepos(username = DEFAULT_GITHUB_USERNAME) {
       if (!options?.silent) setSyncing(true);
 
       const configuredUrl = process.env.NEXT_PUBLIC_REPOS_API_URL?.trim();
+      const isStaticNoBackend =
+        process.env.NEXT_PUBLIC_STATIC_EXPORT === "1" && !configuredUrl;
+
+      if (isStaticNoBackend) {
+        try {
+          const direct = await fetchDirectFromGitHub(username);
+          applySnapshot(direct);
+        } catch (ghErr) {
+          const message =
+            ghErr instanceof Error
+              ? ghErr.message
+              : "Unable to sync GitHub repositories";
+          setError(`${message}. Showing last good data.`);
+          setStale(true);
+          setSource("stale-fallback");
+        } finally {
+          inFlightRef.current = false;
+          setLoading(false);
+          setSyncing(false);
+        }
+        return;
+      }
+
       const apiEndpoint = configuredUrl || "/api/repos";
       const fetchUrl = options?.force
         ? `${apiEndpoint}${apiEndpoint.includes("?") ? "&" : "?"}refresh=1`
