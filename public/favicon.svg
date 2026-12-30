@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="12" fill="#05070a"/>
+  <!-- Outer subtle frame -->
+  <rect x="8" y="8" width="48" height="48" rx="4" fill="none" stroke="#00e5ff" stroke-opacity="0.25" stroke-width="2"/>
+  <!-- Top-left neon green corner bracket -->
+  <path d="M8 22V10a2 2 0 0 1 2-2h12" fill="none" stroke="#39ff14" stroke-width="4" stroke-linecap="square"/>
+  <!-- Bottom-right neon cyan corner bracket -->
+  <path d="M56 42v12a2 2 0 0 1-2 2H42" fill="none" stroke="#00e5ff" stroke-width="4" stroke-linecap="square"/>
+  <!-- Top-right cyan accent dot -->
+  <circle cx="52" cy="12" r="3" fill="#39ff14"/>
+  <!-- Bold ST monogram -->
+  <text x="32" y="42" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="800" letter-spacing="-1" fill="#e6f2f0">ST</text>
+</svg>

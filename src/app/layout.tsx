@@ -35,6 +35,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "https://sidtyagi001.github.io",
   },
+  icons: {
+    icon: [
+      { url: "/favicon.svg", type: "image/svg+xml" },
+    ],
+    shortcut: "/favicon.svg",
+  },
 };
 
 export const viewport: Viewport = {
