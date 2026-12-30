@@ -273,11 +273,11 @@ export function StudioPortfolio() {
           <button
             type="button"
             onClick={() => scrollToSection("hero")}
-            className="flex items-center gap-2.5 text-left font-mono text-xs tracking-wider text-[#e6f2f0]"
+            className="flex shrink-0 items-center gap-2.5 text-left font-mono text-xs tracking-wider text-[#e6f2f0]"
           >
-            <span className="inline-block h-2.5 w-2.5 border border-[#39ff14] bg-[#39ff14]/30" />
-            <span className="font-bold">
-              ANNOTATION<span className="text-[#39ff14]">_STUDIO</span>
+            <span className="inline-block h-2.5 w-2.5 shrink-0 border border-[#39ff14] bg-[#39ff14]/30" />
+            <span className="whitespace-nowrap font-bold">
+              The AI Operations <span className="text-[#39ff14]">Builder</span>
             </span>
           </button>
 

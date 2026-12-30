@@ -2,7 +2,7 @@ export const PROFILE = {
   name: "Siddharth Tyagi",
   heroLines: ["SIDDHARTH", "TYAGI"],
   handle: "Sidtyagi001",
-  brand: "ANNOTATION_STUDIO",
+  brand: "The AI Operations Builder",
   role: "Data Annotation Engineer, Team Lead",
   bio: "Data Annotation Engineer & Team Lead focused on computer vision dataset pipelines, quality review, and automated labeling workflows.",
   siteUrl: "https://sidtyagi001.github.io",
