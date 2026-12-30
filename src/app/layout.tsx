@@ -3,12 +3,13 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://sidtyagi001.github.io"),
-  title: "Siddharth Tyagi — The Annotation Studio | 3D Portfolio",
+  title: "Siddharth Tyagi — The AI Operations Builder | 3D Portfolio",
   description:
     "Interactive 3D portfolio of Siddharth Tyagi (Sidtyagi001), Data Annotation Engineer & Team Lead. Styled like a computer vision labeling studio with live GitHub repository sync.",
   keywords: [
     "Siddharth Tyagi",
     "Sidtyagi001",
+    "The AI Operations Builder",
     "Data Annotation Engineer",
     "Team Lead",
     "Computer Vision",
@@ -18,17 +19,17 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Siddharth Tyagi", url: "https://github.com/Sidtyagi001" }],
   openGraph: {
-    title: "Siddharth Tyagi — The Annotation Studio",
+    title: "Siddharth Tyagi — The AI Operations Builder",
     description:
       "Data Annotation Engineer & Team Lead. Explore live GitHub repositories in a 3D computer vision labeling workspace.",
     url: "https://sidtyagi001.github.io",
     type: "website",
     locale: "en_US",
-    siteName: "The Annotation Studio",
+    siteName: "The AI Operations Builder",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Siddharth Tyagi — The Annotation Studio",
+    title: "Siddharth Tyagi — The AI Operations Builder",
     description:
       "Data Annotation Engineer & Team Lead. Interactive 3D portfolio with live GitHub sync.",
   },

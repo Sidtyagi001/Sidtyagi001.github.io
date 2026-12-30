@@ -790,7 +790,7 @@ export function StudioPortfolio() {
             </div>
 
             <footer className="mt-10 font-mono text-[11px] text-[#8ea3a8]">
-              {PROFILE.name} · The Annotation Studio · Powered by Next.js,
+              {PROFILE.name} · The AI Operations Builder · Powered by Next.js,
               React Three Fiber & live GitHub REST API
             </footer>
           </div>
